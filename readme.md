@@ -5,10 +5,10 @@
 
   <!-- Clean Social & Contact Links -->
   <p align="center">
-    <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+    <a href="https://www.linkedin.com/in/maryamfahadmarketer/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
     </a>
-    <a href="mailto:your.email@example.com">
+    <a href="mailto:maryamfahad3026@gmail.com">
       <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
     </a>
     <a href="https://github.com/Maryam-Fahad" target="_blank">
